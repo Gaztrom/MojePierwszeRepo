@@ -1,1 +1,2 @@
 Test nowej funkcji.
+Nowa funkcja umożliwia testowanie zmian w osobnej gałęzi.
