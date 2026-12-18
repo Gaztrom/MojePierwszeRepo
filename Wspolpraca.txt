@@ -1,0 +1,1 @@
+Test współpracy zespołowej na platformie GitHub.
